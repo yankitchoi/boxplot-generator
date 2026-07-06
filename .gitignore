@@ -1,0 +1,28 @@
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# PyInstaller / Build outputs
+build/
+dist/
+*.spec
+
+# Local data & test output files
+*.xlsx
+*.csv
+!sample_data.csv
+*.png
+!test_double_grouped_plot.png
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
